@@ -71,5 +71,10 @@
   },
   "devDependencies": {
     "markdownlint-cli2": "0.24.2"
+  },
+  "overrides": {
+    "skills": {
+      "tar": "8.1.4"
+    }
   }
 }
