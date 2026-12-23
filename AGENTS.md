@@ -57,7 +57,7 @@ Prefer small, reviewable changes. When adding or modifying a document:
 
 ## Knowledge safety
 
-This repo distinguishes between four claim types:
+This repo distinguishes between these claim types:
 
 - `extracted`: directly stated in a source.
 - `inferred`: reasoned from sources.
